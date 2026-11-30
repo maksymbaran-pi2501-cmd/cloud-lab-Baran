@@ -1,6 +1,6 @@
 # Аналіз результатів тестування REST API
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/maksymbaran-pi2501-cmd/cloud-lab-Baran/blob/main/notebooks/lab_analysis.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1CBJROvYsXUkvtvL1Qgrt3dZODqkAoMMF?usp=sharing)
 
 ## Опис проєкту
 Навчальний аналіз синтетичного набору даних результатів тестування REST API у хмарному середовищі Google Colab за допомогою бібліотек Python (`pandas`, `matplotlib`).
